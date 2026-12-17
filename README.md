@@ -1,6 +1,8 @@
 ## Alassane Sall
 
-**Ingénieur logiciel full-stack · Go · Rust · TypeScript** · Dakar, Sénégal
+<a href="https://alassane-sall.2-31-50-223.sslip.io"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3200&pause=900&color=0B5D63&vCenter=true&width=560&height=40&lines=Ing%C3%A9nieur+logiciel+full-stack;Go+%C2%B7+Rust+%C2%B7+TypeScript;Sites+et+applications+web%2C+de+A+%C3%A0+Z" alt="Ingénieur logiciel full-stack · Go · Rust · TypeScript" /></a>
+
+Dakar, Sénégal
 
 Je conçois, développe et mets en ligne des sites et des applications web de A à Z : interface, API, base de données, hébergement, sécurité et suivi. Formé en informatique à l'université (Master Génie logiciel) puis à Zone01 Dakar (cursus 42).
 
